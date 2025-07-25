@@ -1,0 +1,36 @@
+﻿<Properties StartupConfiguration="{668DA0F4-49A7-412D-8E1F-9BEE15CD360D}|Default">
+  <MonoDevelop.Ide.ItemProperties.APIsAndJSON PreferredExecutionTarget="MonoDevelop.Default" />
+  <MonoDevelop.Ide.Workbench ActiveDocument="APIsAndJSON/RonVSKanyeAPI.cs">
+    <Files>
+      <File FileName="APIsAndJSON/Program.cs" Line="5" Column="18" />
+      <File FileName="APIsAndJSON/OpenWeatherMapAPI.cs" Line="14" Column="43" />
+      <File FileName="APIsAndJSON/RonVSKanyeAPI.cs" Line="11" Column="18" />
+    </Files>
+    <Pads>
+      <Pad Id="ProjectPad">
+        <State name="__root__">
+          <Node name="APIsAndJSON" expanded="True">
+            <Node name="APIsAndJSON" expanded="True" />
+          </Node>
+        </State>
+      </Pad>
+      <Pad Id="ClassPad">
+        <State name="__root__">
+          <Node name="APIsAndJSON" expanded="True">
+            <Node name="APIsAndJSON" expanded="True">
+              <Node name="APIsAndJSON" expanded="True">
+                <Node name="APIsAndJSON.RonVSKanyeAPI" expanded="True" selected="True" />
+              </Node>
+            </Node>
+          </Node>
+        </State>
+      </Pad>
+    </Pads>
+  </MonoDevelop.Ide.Workbench>
+  <MonoDevelop.Ide.Workspace ActiveConfiguration="Debug" />
+  <MonoDevelop.Ide.DebuggingService.Breakpoints>
+    <BreakpointStore />
+  </MonoDevelop.Ide.DebuggingService.Breakpoints>
+  <MultiItemStartupConfigurations />
+  <MonoDevelop.Ide.DebuggingService.PinnedWatches />
+</Properties>

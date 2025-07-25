@@ -14,7 +14,7 @@ namespace APIsAndJSON
             var client = new HttpClient();
             // Makes request for the internet
 
-            var key = "";
+            var key = "ee1e8579e7a235a01d6a370af6aad04f";
             //var city = "Birmingham";
 
 
@@ -46,10 +46,10 @@ namespace APIsAndJSON
                 {
                     Console.WriteLine(e.Message);
                 }
-                Console.WriteLine("Would you like to exit?");
+                Console.WriteLine("Would you like to exit? y/n");
                 var userInput = Console.ReadLine();
                 
-                if(userInput.ToLower().Trim() == "yes")
+                if(userInput.ToLower().Trim() == "y")
                 {
                     break;
                 }

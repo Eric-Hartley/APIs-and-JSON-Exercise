@@ -1,10 +1,10 @@
 {
   "version": 2,
-  "dgSpecHash": "eNP/pZWYyiI=",
+  "dgSpecHash": "12aL2BWUWjEsgM47hLlOt1Rref9C9gvtFeQtS0ENyt/IDZis6OpNq7UQuH6w2KtfKayOHf2TlAYKKRMQIQCN7g==",
   "success": true,
-  "projectFilePath": "C:\\Users\\Eric\\Desktop\\repos\\APIs-and-JSON-Exercise\\APIsAndJSON\\APIsAndJSON.csproj",
+  "projectFilePath": "/Users/erichartley/Desktop/repos/APIs-and-JSON-Exercise/APIsAndJSON/APIsAndJSON.csproj",
   "expectedPackageFiles": [
-    "C:\\Users\\Eric\\.nuget\\packages\\newtonsoft.json\\13.0.3\\newtonsoft.json.13.0.3.nupkg.sha512"
+    "/Users/erichartley/.nuget/packages/newtonsoft.json/13.0.3/newtonsoft.json.13.0.3.nupkg.sha512"
   ],
   "logs": []
 }
