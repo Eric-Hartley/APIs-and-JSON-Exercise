@@ -12,10 +12,12 @@ namespace APIsAndJSON
         public static void GetWeatherForecast()
         {
             var client = new HttpClient();
+            Console.Write("Enter API key: ");
             // Makes request for the internet
 
-            var key = "ee1e8579e7a235a01d6a370af6aad04f";
-            //var city = "Birmingham";
+            var key = Console.ReadLine().Trim();
+            var city = "Birmingham";
+
 
 
             //var forecastURL = $"api.openweathermap.org/data/2.5/forecast?q={city}&appid={key}";
@@ -30,17 +32,19 @@ namespace APIsAndJSON
             while (true)
             {
                 Console.WriteLine();
-                Console.Write("Please enter the city name: ");
-                var city_name = Console.ReadLine();
+                //Console.Write("Please enter the city latitude: ");
+                var lat = 33.51;
+                //Console.Write("Please enter the city longitude: ");
+                var lon = 86.81;
                 Console.WriteLine();
 
                 try
                 {
-                    var forecastURL = $"https://api.openweathermap.org/data/2.5/forecast?q={city_name}&appid={key}";
+                    var forecastURL = $"https://api.openweathermap.org/data/3.0/onecall?lat={lat}&lon={lon}&units=imperial&appid={key}";
                     var response = client.GetStringAsync(forecastURL).Result;
-                    var formattedResponse = JObject.Parse(response).GetValue("main").ToString();
+                    var formattedResponse = JObject.Parse(response).GetValue("current").ToString();
                     var temp = JObject.Parse(formattedResponse).GetValue("temp");
-                    Console.WriteLine($"The current temperature is {temp} degrees F in {city_name}");
+                    Console.WriteLine($"The current temperature is {temp} degrees F in {city}");
                 }
                 catch (Exception e)
                 {
